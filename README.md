@@ -12,4 +12,4 @@
 - [x] 注册账号
 - [x] 开启两步验证
 - [x] 创建第一个仓库
-- [ ] 提交第一个 Pull Request
+- [x] 提交第一个 Pull Request
